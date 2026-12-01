@@ -11,15 +11,12 @@ function About() {
                 <div className="info">
                     <span className="greeting">Nice to meet you!</span>
                     <br/>
-                    <br/>I'm a gradaute accountant currently immersed in the field of 
-                    business tax services. 
+                    <br/>I'm an accoutant. I love learning new programming languages during my free time. 
                     <br/>
-                    <br/>Beyond numbers and financial statements, my true passion lies
-                    information systems and technology.
+                    <br/>experimenting in the kitchen and occasionally heading out for a bit of fishing.
                     <br/>
-                    <br/>Eager to merge my accounting expertise with technological 
-                    innovation, I'm on a journey to integrate financial solutions in
-                    the digital realm.
+                    <br/>I'm also a Manchester United supporter — unfortunately, 
+                        supporting them comes with its fair share of heartbreak!
                 </div>
             </div>
         </div>

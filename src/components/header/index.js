@@ -11,7 +11,7 @@ function Header() {
             <div className="header-section">
                 <div className="logo">
                     <a href="#intro">
-                    JEFRI ISLAM
+                    Jeffrey Wong
                     </a>
                 </div>
                 <div className="menu_bar">

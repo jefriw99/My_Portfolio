@@ -14,7 +14,7 @@ function Intro() {
         <div className="intro">
             <div className="intro_left">
                 <span className="style_name" ref={textRef}></span> 
-                <br/>I'm <span className="style_name">Jefri</span> 😀,
+                <br/>I'm <span className="style_name">Jeffrey</span> 😀,
                 <br/> and I love 
                 <br/>building websites.
             </div>
